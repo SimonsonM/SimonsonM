@@ -1,5 +1,3 @@
-# Mike Simonson
-
 **Open to remote roles:** AI implementation, AI operations, technical program management.
 
 ### Built in 2026 (private, proprietary)
