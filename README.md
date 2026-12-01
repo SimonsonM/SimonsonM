@@ -1,9 +1,5 @@
 # Mike Simonson
 
-Operations leader turned AI product builder. 20 years running systems that
-can't fail (hydroelectric plants, construction, aviation, manufacturing),
-and in 2026 I built AI software from scratch as sole owner. MBA, B.S. Psychology.
-
 **Open to remote roles:** AI implementation, AI operations, technical program management.
 
 ### Built in 2026 (private, proprietary)
