@@ -3,7 +3,7 @@
 ### Built in 2026 (private, proprietary)
 - Auditable AI memory platform for regulated industries. Every answer traces to its source.
 - Infrastructure risk-intelligence platform producing evidence-cited risk briefs.
-- Automated job-application platform: 15+ sources, 450+ applications submitted.
+- Automated job-application platform: 15+ sources.
 - Approval-gated outreach agent: no message sends without human sign-off.
 
 ### Start here (public)
